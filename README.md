@@ -9,10 +9,10 @@
 
 I'm a senior Biology student at Temple University on the pre-medical track, interested in women's health, cancer genomics, and the potential of artificial intelligence to advance equitable biomedical research.
 
-- 🎓 Temple University | Biology, B.S. candidate, Class of 2027
-- 🩺 Mayo Clinic UPS Academic Year Scholar
-- 🧠 Co-founder & Vice President, Brain Exercise Initiative at Temple
-- 🌱 President, Temple University Clean Up Club
+-  Temple University | Biology, B.S. candidate, Class of 2027
+-  Mayo Clinic UPS Academic Year Scholar
+-  Co-founder & Vice President, Brain Exercise Initiative at Temple
+- President, Temple University Clean Up Club
 
 ## Featured research
 
