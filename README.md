@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Aganiele Cetoute 👋🏾</h1>
+<h1 align="center">Hi, I'm Aganiele Cetoute </h1>
 <p align="center"><strong>Biology · Medicine · Bioinformatics · Health Equity</strong></p>
 <p align="center"><em>Exploring the intersection of medicine, technology, and equitable healthcare.</em></p>
 <p align="center"><a href="https://www.linkedin.com/in/aganiele-cetoute-511b3b373">Connect with me on LinkedIn</a></p>
